@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    <title>index</title>
+</head>
+<body>
+
+     <div class="login-container">
+        <form class="transparent-form" id="f1">
+            <h2><i class="fa-solid fa-cloud-sun icon-t"></i>weather app</h2>
+            <div class="input-group">
+                <input type="text" placeholder="Enter country name" id="country">
+            </div>
+          
+            <button type="submit">Get Weather</button>
+
+             <div id="info">
+
+                <div class="info-card">
+                   <span class="icon"><i class="fa-solid fa-location-dot"></i></span>
+                   <p id="location">Country: </p>
+                </div>
+
+                <div class="info-card">
+        <span class="icon"><i class="fa-solid fa-globe"></i></span>
+        <p id="latitude">Latitude: </p>
+    </div>
+    <div class="info-card">
+        <span class="icon"><i class="fa-solid fa-globe"></i></span>
+        <p id="longitude">Longitude: </p>
+    </div>
+    <div class="info-card">
+        <span class="icon"><i class="fa-solid fa-cloud-sun"></i></span>
+        <p id="forecast">Temperature: </p>
+    </div>
+             </div>
+        
+          <p id="error" style="color:red"></p>
+        </form>
+    </div>
+   
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
